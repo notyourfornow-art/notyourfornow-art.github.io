@@ -41,10 +41,82 @@ footer{background:#ddd;text-align:center;padding:15px;font-size:14px}
 <p>Фактическая скорость зависит от оборудования, расстояния, помех и возможностей интернет-подключения.</p></section>
 <section id="security"><h2>4. Безопасность беспроводных сетей</h2><p>Если сеть не защищена, посторонние люди могут попытаться подключиться к ней. Для повышения безопасности рекомендуется:</p><ul><li>Использовать сложный пароль Wi-Fi.</li><li>Включить WPA2-AES или WPA3, если он поддерживается.</li><li>Изменить стандартный пароль администратора роутера.</li><li>Регулярно обновлять программное обеспечение роутера.</li><li>Не подключаться к подозрительным общественным сетям.</li></ul></section>
 <section id="test"><h2>5. Проверка знаний</h2><p>Ответьте на три вопроса по теме.</p><form id="quiz">
-<div class="question"><p><b>1. Как передаются данные в Wi-Fi?</b></p><label><input type="radio" name="q1" value="0"> Только по кабелю</label><br><label><input type="radio" name="q1" value="1"> С помощью радиоволн</label><br><label><input type="radio" name="q1" value="0"> С помощью спутника</label></div>
-<div class="question"><p><b>2. Для чего нужен пароль Wi-Fi?</b></p><label><input type="radio" name="q2" value="1"> Для ограничения доступа к сети</label><br><label><input type="radio" name="q2" value="0"> Для увеличения размера экрана</label><br><label><input type="radio" name="q2" value="0"> Для ускорения компьютера</label></div>
-<div class="question"><p><b>3. Что может ослабить сигнал Wi-Fi?</b></p><label><input type="radio" name="q3" value="1"> Стены и помехи</label><br><label><input type="radio" name="q3" value="0"> Название сети</label><br><label><input type="radio" name="q3" value="0"> Цвет роутера</label></div>
-<button type="submit">Проверить ответы</button><div id="result"></div></form></section>
+
+    <div class="question">
+        <p><b>1. Как передаются данные в Wi-Fi?</b></p>
+        <label><input type="radio" name="q1" value="0"> Только по кабелю</label><br>
+        <label><input type="radio" name="q1" value="1"> С помощью радиоволн</label><br>
+        <label><input type="radio" name="q1" value="0"> С помощью спутника</label>
+    </div>
+
+    <div class="question">
+        <p><b>2. Для чего нужен пароль Wi-Fi?</b></p>
+        <label><input type="radio" name="q2" value="1"> Для ограничения доступа к сети</label><br>
+        <label><input type="radio" name="q2" value="0"> Для увеличения размера экрана</label><br>
+        <label><input type="radio" name="q2" value="0"> Для ускорения компьютера</label>
+    </div>
+
+    <div class="question">
+        <p><b>3. Что может ослабить сигнал Wi-Fi?</b></p>
+        <label><input type="radio" name="q3" value="1"> Стены и помехи</label><br>
+        <label><input type="radio" name="q3" value="0"> Название сети</label><br>
+        <label><input type="radio" name="q3" value="0"> Цвет роутера</label>
+    </div>
+
+    <div class="question">
+        <p><b>4. Как называется имя беспроводной сети?</b></p>
+        <label><input type="radio" name="q4" value="0"> IP</label><br>
+        <label><input type="radio" name="q4" value="1"> SSID</label><br>
+        <label><input type="radio" name="q4" value="0"> USB</label>
+    </div>
+
+    <div class="question">
+        <p><b>5. Какое устройство создаёт беспроводную сеть дома?</b></p>
+        <label><input type="radio" name="q5" value="0"> Принтер</label><br>
+        <label><input type="radio" name="q5" value="0"> Монитор</label><br>
+        <label><input type="radio" name="q5" value="1"> Wi-Fi-роутер</label>
+    </div>
+
+    <div class="question">
+        <p><b>6. Что обозначает стандарт IEEE 802.11?</b></p>
+        <label><input type="radio" name="q6" value="1"> Семейство стандартов беспроводных сетей</label><br>
+        <label><input type="radio" name="q6" value="0"> Тип разъёма для монитора</label><br>
+        <label><input type="radio" name="q6" value="0"> Формат аудиофайла</label>
+    </div>
+
+    <div class="question">
+        <p><b>7. Какой диапазон используется сетями Wi-Fi?</b></p>
+        <label><input type="radio" name="q7" value="1"> 2,4 ГГц</label><br>
+        <label><input type="radio" name="q7" value="0"> 20 кГц</label><br>
+        <label><input type="radio" name="q7" value="0"> 100 ГГц</label>
+    </div>
+
+    <div class="question">
+        <p><b>8. Какой вариант защиты Wi-Fi является современным?</b></p>
+        <label><input type="radio" name="q8" value="0"> WEP</label><br>
+        <label><input type="radio" name="q8" value="1"> WPA3</label><br>
+        <label><input type="radio" name="q8" value="0"> Отсутствие пароля</label>
+    </div>
+
+    <div class="question">
+        <p><b>9. Что делает точка доступа?</b></p>
+        <label><input type="radio" name="q9" value="1"> Соединяет беспроводные устройства с сетью</label><br>
+        <label><input type="radio" name="q9" value="0"> Заряжает телефон</label><br>
+        <label><input type="radio" name="q9" value="0"> Увеличивает яркость экрана</label>
+    </div>
+
+    <div class="question">
+        <p><b>10. От чего зависит качество Wi-Fi-соединения?</b></p>
+        <label><input type="radio" name="q10" value="0"> Только от цвета роутера</label><br>
+        <label><input type="radio" name="q10" value="1"> От расстояния, препятствий и помех</label><br>
+        <label><input type="radio" name="q10" value="0"> Только от названия сети</label>
+    </div>
+
+    <button type="submit">Проверить ответы</button>
+
+    <div id="result"></div>
+
+</form></section>
 <section id="sources"><h2>6. Полезные источники</h2><ul><li><a href="https://www.wi-fi.org/" target="_blank" rel="noopener">Официальный сайт Wi-Fi Alliance</a></li><li><a href="https://standards.ieee.org/" target="_blank" rel="noopener">Организация IEEE и стандарты связи</a></li></ul>
 <script>
 document.getElementById("quiz").addEventListener("submit",function(event){event.preventDefault();var score=0;var questions=["q1","q2","q3"];for(var i=0;i<questions.length;i++){var answer=document.querySelector('input[name="'+questions[i]+'"]:checked');if(!answer){document.getElementById("result").textContent="Пожалуйста, ответьте на все вопросы.";return;}score+=Number(answer.value);}document.getElementById("result").textContent="Ваш результат: "+score+" из 3.";});
